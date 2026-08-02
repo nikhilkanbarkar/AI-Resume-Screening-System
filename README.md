@@ -327,7 +327,6 @@ pandas
 
 ## ⭐ If you like this project, don't forget to give it a Star!
 
-⬇️ **Continue with Part 2**
 
 </div>
 
@@ -631,25 +630,21 @@ git push origin feature-name
 
 ---
 
-# 📜 License
-
-This project is licensed under the **MIT License**.
-
-You are free to use, modify, and distribute this project.
-
----
-
 # 👨‍💻 Author
 
 ## Nikhil Kanbarkar
 
-**Electronics & Communication Engineering Student**
+## 👨‍💻 Author
 
-**Machine Learning Enthusiast**
+**Nikhil Kanbarkar**
 
-**AI Developer**
+🎓 B.E. Electronics & Communication Engineering
 
-**Generative AI Learner**
+🤖 AI & Machine Learning Enthusiast
+
+💡 Passionate about Generative AI, LLMs, Computer Vision, and Intelligent Systems
+
+📍 Belagavi, Karnataka, India
 
 ---
 
@@ -657,15 +652,15 @@ You are free to use, modify, and distribute this project.
 
 <p align="left">
 
-<a href="https://github.com/yourusername">
+<a href="https://github.com/nikhilkanbarkar">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github">
 </a>
 
-<a href="https://linkedin.com/in/yourprofile">
+<a href="https://linkedin.com/in/nikhil-kanbarkar">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin">
 </a>
 
-<a href="mailto:yourmail@gmail.com">
+<a href="nikhilkanbarkar101@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail">
 </a>
 
@@ -675,7 +670,6 @@ You are free to use, modify, and distribute this project.
 
 # 📊 GitHub Statistics
 
-> Replace **yourusername** with your GitHub username.
 
 <p align="center">
 
@@ -708,7 +702,7 @@ It serves as a strong portfolio project for students and professionals pursuing 
 
 ---
 
-# 🙏 Acknowledgements
+#  Acknowledgements
 
 Special thanks to the open-source community and the amazing technologies that made this project possible.
 
