@@ -330,3 +330,403 @@ pandas
 ⬇️ **Continue with Part 2**
 
 </div>
+
+# 🚀 Example Usage
+
+## Step 1 — Upload Resume
+
+Choose a PDF resume from your computer.
+
+---
+
+## Step 2 — Paste Job Description
+
+Paste the complete Job Description into the text area.
+
+Example:
+
+```text
+Machine Learning Intern
+
+Requirements:
+
+• Python
+
+• SQL
+
+• Machine Learning
+
+• Scikit-Learn
+
+• Pandas
+
+• NumPy
+
+• Data Analysis
+
+• Git
+
+• Problem Solving
+
+Responsibilities
+
+• Build ML Models
+
+• Data Cleaning
+
+• Model Evaluation
+
+• Visualization
+```
+
+---
+
+## Step 3 — Click **Analyze Resume**
+
+The application automatically performs:
+
+- Resume Parsing
+- Keyword Matching
+- ATS Score Calculation
+- AI Resume Analysis
+- Hiring Recommendation
+
+---
+
+# 📊 Sample Output
+
+## ATS Match Score
+
+```text
+89%
+```
+
+---
+
+## Candidate Summary
+
+```text
+The candidate demonstrates strong Machine Learning fundamentals with practical
+experience in Python, Pandas, NumPy, LangChain, and Google Gemini. The resume
+aligns well with the provided Job Description and shows good project exposure.
+```
+
+---
+
+## Skills Found
+
+```text
+Python
+
+Machine Learning
+
+NumPy
+
+Pandas
+
+Data Analysis
+
+LangChain
+
+Google Gemini
+
+Problem Solving
+```
+
+---
+
+## Missing Skills
+
+```text
+SQL
+
+Git
+
+Scikit-Learn
+
+Docker
+```
+
+---
+
+## Suggestions
+
+```text
+✔ Add SQL projects
+
+✔ Mention Git usage
+
+✔ Add Docker knowledge
+
+✔ Include measurable achievements
+
+✔ Improve ATS keywords
+```
+
+---
+
+## Recommendation
+
+```text
+Recommended for Interview
+```
+
+---
+
+# ⚙️ Application Modules
+
+| Module | Responsibility |
+|----------|---------------|
+| `app.py` | Streamlit User Interface |
+| `resume_parser.py` | Reads PDF resumes |
+| `jd_matcher.py` | Calculates keyword similarity |
+| `llm.py` | Connects to Google Gemini |
+| `prompts.py` | Stores AI prompts |
+| `utils.py` | Helper functions |
+
+---
+
+# 🧠 ATS Workflow
+
+```mermaid
+flowchart LR
+
+A[Resume]
+
+-->
+
+B[Extract Text]
+
+-->
+
+C[Find Keywords]
+
+-->
+
+D[Compare with JD]
+
+-->
+
+E[ATS Score]
+
+-->
+
+F[Result]
+```
+
+---
+
+# 🤖 LLM Workflow
+
+```mermaid
+flowchart LR
+
+A[Resume Text]
+
+-->
+
+B[Job Description]
+
+-->
+
+C[Prompt Engineering]
+
+-->
+
+D[Google Gemini]
+
+-->
+
+E[AI Analysis]
+
+-->
+
+F[Response]
+
+-->
+
+G[Streamlit Dashboard]
+```
+
+---
+
+# 🛡️ Error Handling
+
+The application gracefully handles common errors.
+
+| Error | Solution |
+|---------|----------|
+| No Resume Uploaded | Shows warning |
+| Empty Job Description | Validation message |
+| Invalid PDF | Displays error |
+| Corrupted PDF | Prevents parsing |
+| Invalid API Key | Authentication error |
+| Network Failure | Retry message |
+| Gemini API Error | User-friendly error |
+| Empty Resume | Validation error |
+
+---
+
+# 📈 Future Improvements
+
+- 📄 DOCX Resume Support
+- 📑 Multiple Resume Comparison
+- 📊 Interactive Analytics Dashboard
+- 📥 Export Analysis as PDF
+- 📧 Email Report Sharing
+- 🌐 Multi-language Resume Support
+- 📂 Resume History
+- 🧾 Candidate Ranking
+- 🔍 Advanced ATS Keyword Engine
+- ☁ Cloud Deployment
+- 🔐 User Authentication
+- 🗄 Database Integration
+
+---
+
+# 🛣️ Project Roadmap
+
+- ✅ Resume Upload
+- ✅ PDF Parsing
+- ✅ Job Description Input
+- ✅ Keyword Matching
+- ✅ ATS Score
+- ✅ Gemini AI Integration
+- ✅ Hiring Recommendation
+- ⏳ PDF Report Export
+- ⏳ Resume Ranking
+- ⏳ Authentication
+- ⏳ Database Support
+- ⏳ Cloud Deployment
+
+---
+
+# 🤝 Contributing
+
+Contributions are always welcome.
+
+If you'd like to improve this project:
+
+1. Fork the repository
+
+2. Create a new feature branch
+
+```bash
+git checkout -b feature-name
+```
+
+3. Commit your changes
+
+```bash
+git commit -m "Added new feature"
+```
+
+4. Push to GitHub
+
+```bash
+git push origin feature-name
+```
+
+5. Create a Pull Request
+
+---
+
+# 📜 License
+
+This project is licensed under the **MIT License**.
+
+You are free to use, modify, and distribute this project.
+
+---
+
+# 👨‍💻 Author
+
+## Nikhil Kanbarkar
+
+**Electronics & Communication Engineering Student**
+
+**Machine Learning Enthusiast**
+
+**AI Developer**
+
+**Generative AI Learner**
+
+---
+
+# 🌐 Connect With Me
+
+<p align="left">
+
+<a href="https://github.com/yourusername">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github">
+</a>
+
+<a href="https://linkedin.com/in/yourprofile">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin">
+</a>
+
+<a href="mailto:yourmail@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail">
+</a>
+
+</p>
+
+---
+
+# 📊 GitHub Statistics
+
+> Replace **yourusername** with your GitHub username.
+
+<p align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=tokyonight" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=yourusername&theme=tokyonight" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=tokyonight"/>
+
+</p>
+
+---
+
+# 🌟 Why This Project?
+
+This project demonstrates practical skills in:
+
+- Artificial Intelligence
+- Large Language Models (LLMs)
+- Prompt Engineering
+- LangChain
+- Google Gemini API
+- Resume Parsing
+- ATS-Based Screening
+- Streamlit Application Development
+- Modular Python Programming
+- Git & GitHub
+
+It serves as a strong portfolio project for students and professionals pursuing careers in **Artificial Intelligence**, **Machine Learning**, **Generative AI**, and **Python Development**.
+
+---
+
+# 🙏 Acknowledgements
+
+Special thanks to the open-source community and the amazing technologies that made this project possible.
+
+- Python
+- Streamlit
+- LangChain
+- Google Gemini
+- Google GenAI SDK
+- PyPDF
+- Pandas
+- GitHub
+
+---
+
+<div align="center">
+
+## ⭐ Star this repository if you found it helpful!
+
+**Made with ❤️ using Python, Streamlit, LangChain & Google Gemini**
+
+</div>
